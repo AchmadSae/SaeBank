@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+accounts:
+  message: "Welcome to Achmad accounts related prod APIs "
+  contactDetails:
+    name: "Achmad Saepudin - Product Owner"
+    email: "kasaea@eazybank.com"
+  onCallSupport:
+    - (453) 392-4829
+    - (236) 203-0384
