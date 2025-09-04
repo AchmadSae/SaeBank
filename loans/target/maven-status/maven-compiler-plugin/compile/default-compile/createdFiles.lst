@@ -1,0 +1,17 @@
+com\sae\loans\dto\ErrorResponseDto.class
+com\sae\loans\dto\LoansDto.class
+com\sae\loans\entity\Loans.class
+com\sae\loans\constants\LoansConstants.class
+com\sae\loans\exception\ResourceNotFoundException.class
+com\sae\loans\mapper\LoansMapper.class
+com\sae\loans\service\impl\LoansServiceImpl.class
+com\sae\loans\dto\LoansContactInfoDto.class
+com\sae\loans\exception\LoanAlreadyExistsException.class
+com\sae\loans\audit\AuditAwareImpl.class
+com\sae\loans\exception\GlobalExceptionHandler.class
+com\sae\loans\LoansApplication.class
+com\sae\loans\dto\ResponseDto.class
+com\sae\loans\service\ILoansService.class
+com\sae\loans\entity\BaseEntity.class
+com\sae\loans\controller\LoansController.class
+com\sae\loans\repository\LoansRepository.class

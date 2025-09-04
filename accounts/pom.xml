@@ -116,7 +116,7 @@
 				<version>3.4.2</version>
 				<configuration>
 					<to>
-						<image>kasae21/${project.artifactId}:s7</image>
+						<image>kasae21/${project.artifactId}:s9</image>
 					</to>
 				</configuration>
 			</plugin>

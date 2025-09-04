@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: "eurekaserver"
+  config:
+    import: "optional:configserver:http://localhost:8071/"
+# Server and management settings
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"  # Expose all actuator endpoints
+  health:
+    readiness-state:
+      enabled: true   # Enable readiness probe (for Kubernetes)
+    liveness-state:
+      enabled: true   # Enable liveness probe
+  endpoint:
+    health:
+      probes:
+        enabled: true  # Expose /health/liveness and /health/readiness
