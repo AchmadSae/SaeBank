@@ -7,18 +7,18 @@ spring:
     import: "optional:configserver:http://localhost:8071/"
   cloud:
     gateway:
-      server:
-        webflux:
-          discovery locator:
-            enabled: true
-
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
 management:
   endpoints:
     web:
       exposure:
         include: "*"
   endpoint:
-    enable: true
+    gateway:
+      access: unrestricted
   info:
     env:
       enabled: true
